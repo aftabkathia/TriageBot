@@ -1,0 +1,77 @@
+[
+  {
+    "account_id": "4821",
+    "customer_name": "Aisha Rahman",
+    "email": "aisha.rahman@example.com",
+    "balance": 312.45,
+    "currency": "USD",
+    "status": "active",
+    "last_transaction": {
+      "id": "txn-9001",
+      "amount": -2.00,
+      "type": "convenience_fee",
+      "description": "Instant transfer fee",
+      "date": "2026-08-08"
+    }
+  },
+  {
+    "account_id": "7730",
+    "customer_name": "Marcus Chen",
+    "email": "marcus.chen@example.com",
+    "balance": 1480.00,
+    "currency": "USD",
+    "status": "active",
+    "last_transaction": {
+      "id": "txn-9002",
+      "amount": -75.00,
+      "type": "purchase",
+      "description": "Merchant payment — BlueCart",
+      "date": "2026-08-07"
+    }
+  },
+  {
+    "account_id": "2199",
+    "customer_name": "Sofia Alvarez",
+    "email": "sofia.alvarez@example.com",
+    "balance": 54.20,
+    "currency": "USD",
+    "status": "active",
+    "last_transaction": {
+      "id": "txn-9003",
+      "amount": 200.00,
+      "type": "deposit",
+      "description": "Payroll deposit",
+      "date": "2026-08-05"
+    }
+  },
+  {
+    "account_id": "5504",
+    "customer_name": "Jordan Lee",
+    "email": "jordan.lee@example.com",
+    "balance": 0.00,
+    "currency": "USD",
+    "status": "restricted",
+    "last_transaction": {
+      "id": "txn-9004",
+      "amount": -12.99,
+      "type": "subscription",
+      "description": "NimbusPay Plus monthly",
+      "date": "2026-08-01"
+    }
+  },
+  {
+    "account_id": "6612",
+    "customer_name": "Priya Nair",
+    "email": "priya.nair@example.com",
+    "balance": 892.10,
+    "currency": "USD",
+    "status": "active",
+    "last_transaction": {
+      "id": "txn-9005",
+      "amount": -40.00,
+      "type": "transfer",
+      "description": "Transfer to savings",
+      "date": "2026-08-09"
+    }
+  }
+]
